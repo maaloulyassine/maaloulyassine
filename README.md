@@ -1,6 +1,6 @@
 # 👋 Mohamed Yassine Maaloul
 
-**Software Engineering Student · Cybersecurity & Cloud**
+**Software Engineering Student · Cybersecurity & Cloud**<br>
 **Étudiant en Génie Logiciel · Cybersécurité & Cloud**
 
 📍 Ben Arous, Tunisia · [LinkedIn](https://www.linkedin.com/in/maaloulyassine) · [yassine.maaloul2005@gmail.com](mailto:yassine.maaloul2005@gmail.com)
