@@ -14,9 +14,9 @@
 Final-year Software Engineering student at the **Faculté des Sciences de Monastir**, focused on **application security and cloud**. I have done two internships at **Linedata Tunisia**: one in penetration testing and one in software development. I am looking for a **final-year internship (PFE) in cybersecurity or cloud security**.
 
 ### 💼 Experience
-- **Penetration Testing Intern — Linedata Tunisia** · *Aug 2026*
+- **Penetration Testing Intern — Linedata Tunisia** · *Aug 2026*<br>
   Security assessment of a web application's authentication module with OWASP ZAP and manual testing: session management, Content Security Policy, XSS and outdated dependencies, documented with remediation recommendations.
-- **Software Developer Intern — Linedata Tunisia** · *Aug 2025*
+- **Software Developer Intern — Linedata Tunisia** · *Aug 2025*<br>
   Python CLI tool automating Entity Framework Core migrations (.NET Core), with SQL script generation (delta, cumulative, rollback) and structured logging.
 
 ### 🚀 Featured projects
@@ -48,9 +48,9 @@ Arabic (native) · French (fluent) · English (professional) · German (basic)
 Étudiant en dernière année de Licence en Sciences de l'Informatique (Génie Logiciel) à la **Faculté des Sciences de Monastir**, orienté **sécurité des applications et cloud**. J'ai effectué deux stages chez **Linedata Tunisie**, l'un en test d'intrusion et l'autre en développement logiciel. Je recherche un **stage PFE en cybersécurité ou en sécurité cloud**.
 
 ### 💼 Expérience
-- **Stagiaire en test d'intrusion — Linedata Tunisie** · *août 2026*
+- **Stagiaire en test d'intrusion — Linedata Tunisie** · *août 2026*<br>
   Évaluation de sécurité du module d'authentification d'une application web avec OWASP ZAP et des tests manuels : gestion des sessions, Content Security Policy, XSS et dépendances obsolètes, avec des recommandations de remédiation.
-- **Stagiaire développeur logiciel — Linedata Tunisie** · *août 2025*
+- **Stagiaire développeur logiciel — Linedata Tunisie** · *août 2025*<br>
   Outil CLI en Python automatisant les migrations Entity Framework Core (.NET Core), avec génération de scripts SQL (delta, cumulatif, rollback) et logs structurés.
 
 ### 🚀 Projets phares
