@@ -23,15 +23,18 @@ Final-year Software Engineering student at the **Faculté des Sciences de Monast
 | Project | Description | Stack |
 |---|---|---|
 | [**Helpdesk Intelligent (PFA)**](https://github.com/maaloulyassine/PFA) | IT helpdesk with automatic ticket categorization, priority/SLA engine, auto-assignment and real-time notifications | Spring Boot, React, PostgreSQL, JWT, WebSocket |
+| [**Lamsa by Farah**](https://github.com/maaloulyassine/lamsa-by-farah) · [live demo](https://maaloulyassine.github.io/lamsa-by-farah/) | Mobile-first wedding-planning PWA for Tunisian couples: smart planner, budget in TND, catalogue of 189 real providers, Row Level Security on all tables, CI/CD to GitHub Pages | React 19, Vite, Supabase (Postgres, Auth, RLS), GitHub Actions |
+| [**ShopFlow**](https://github.com/maaloulyassine/java_project) | B2C e-commerce marketplace with admin, seller and customer roles: catalogue, cart, orders, simulated payment, coupons, reviews and dashboards | Spring Boot 3, JWT, JPA, Next.js 14, TypeScript, Tailwind |
+| [**NutriSport**](https://github.com/maaloulyassine/nutrisport-) | Nutrition coach PWA for athletes: food diary, meal planner, goals, barcode scanner, food recognition from photos and an assistant chatbot | JavaScript, TensorFlow.js (MobileNet), Bootstrap, Chart.js |
 | [**Smart Home Network**](https://github.com/maaloulyassine/smart-home-network-project) | Secure IoT home network with VLANs and firewall rules | Cisco Packet Tracer |
 | [**Mini projects**](https://github.com/maaloulyassine/Mini-projets-Python-C) | Small programs in Python and C | Python, C |
 
 ### 🛠️ Skills
 - **Security:** OWASP ZAP, web application security testing (XSS, CSP, session & cookie hardening)
 - **Cloud & DevOps:** AWS (EC2, S3), Docker, Linux (Bash), Git
-- **Languages:** Python, Java, C# (.NET), JavaScript (ES6+), C, SQL
-- **Frameworks:** Spring Boot, .NET Core, Entity Framework, React, Node.js, React Native
-- **Databases:** PostgreSQL, MySQL, SQL Server
+- **Languages:** Python, Java, C# (.NET), JavaScript (ES6+), TypeScript, C, SQL
+- **Frameworks:** Spring Boot, .NET Core, Entity Framework, React, Next.js, Node.js, React Native
+- **Databases:** PostgreSQL, MySQL, SQL Server, Supabase
 
 ### 📜 Certifications
 - AWS Training & Certification — Introduction to Amazon EC2, Introduction to Amazon S3 (2026)
@@ -57,15 +60,18 @@ Arabic (native) · French (fluent) · English (professional) · German (basic)
 | Projet | Description | Technologies |
 |---|---|---|
 | [**Helpdesk Intelligent (PFA)**](https://github.com/maaloulyassine/PFA) | Helpdesk informatique avec catégorisation automatique des tickets, moteur de priorité/SLA, affectation automatique et notifications en temps réel | Spring Boot, React, PostgreSQL, JWT, WebSocket |
+| [**Lamsa by Farah**](https://github.com/maaloulyassine/lamsa-by-farah) · [démo en ligne](https://maaloulyassine.github.io/lamsa-by-farah/) | PWA mobile de préparation de mariage pour les couples tunisiens : planning intelligent, budget en TND, catalogue de 189 vrais prestataires, Row Level Security sur toutes les tables, CI/CD vers GitHub Pages | React 19, Vite, Supabase (Postgres, Auth, RLS), GitHub Actions |
+| [**ShopFlow**](https://github.com/maaloulyassine/java_project) | Marketplace e-commerce B2C avec rôles admin, vendeur et client : catalogue, panier, commandes, paiement simulé, coupons, avis et tableaux de bord | Spring Boot 3, JWT, JPA, Next.js 14, TypeScript, Tailwind |
+| [**NutriSport**](https://github.com/maaloulyassine/nutrisport-) | PWA de coaching nutritionnel pour sportifs : journal alimentaire, planificateur de repas, objectifs, scanner de codes-barres, reconnaissance d'aliments par photo et chatbot assistant | JavaScript, TensorFlow.js (MobileNet), Bootstrap, Chart.js |
 | [**Smart Home Network**](https://github.com/maaloulyassine/smart-home-network-project) | Réseau domotique IoT sécurisé avec VLANs et règles de pare-feu | Cisco Packet Tracer |
 | [**Mini-projets**](https://github.com/maaloulyassine/Mini-projets-Python-C) | Petits programmes en Python et en C | Python, C |
 
 ### 🛠️ Compétences
 - **Sécurité :** OWASP ZAP, tests de sécurité d'applications web (XSS, CSP, sécurisation des sessions et cookies)
 - **Cloud & DevOps :** AWS (EC2, S3), Docker, Linux (Bash), Git
-- **Langages :** Python, Java, C# (.NET), JavaScript (ES6+), C, SQL
-- **Frameworks :** Spring Boot, .NET Core, Entity Framework, React, Node.js, React Native
-- **Bases de données :** PostgreSQL, MySQL, SQL Server
+- **Langages :** Python, Java, C# (.NET), JavaScript (ES6+), TypeScript, C, SQL
+- **Frameworks :** Spring Boot, .NET Core, Entity Framework, React, Next.js, Node.js, React Native
+- **Bases de données :** PostgreSQL, MySQL, SQL Server, Supabase
 
 ### 📜 Certifications
 - AWS Training & Certification — Introduction to Amazon EC2, Introduction to Amazon S3 (2026)
